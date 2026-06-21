@@ -1,0 +1,16 @@
+/.idea/
+/.agents/
+/.codex/
+/.gitrepo/
+
+/files/
+
+/springboot/target/
+*.class
+*.log
+
+/vue/node_modules/
+/vue/dist/
+
+.DS_Store
+Thumbs.db
